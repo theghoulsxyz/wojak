@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-[#0b0f17] text-white antialiased;
+  background-image:
+    radial-gradient(circle at top, rgba(79, 70, 229, 0.25), transparent 32%),
+    radial-gradient(circle at 80% 20%, rgba(244, 114, 182, 0.18), transparent 24%),
+    linear-gradient(180deg, #0b0f17 0%, #0a0d14 100%);
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(168, 85, 247, 0.4) transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: rgba(168, 85, 247, 0.45);
+  border-radius: 999px;
+}
+
+.range {
+  @apply h-2 w-full cursor-pointer appearance-none rounded-full bg-white/10;
+}
+
+.range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  @apply h-5 w-5 rounded-full border-2 border-white bg-fuchsia-400;
+}
+
+.card {
+  @apply rounded-3xl border border-white/10 bg-white/5 backdrop-blur-xl shadow-glow;
+}
+
+.button-primary {
+  @apply inline-flex items-center justify-center rounded-2xl bg-gradient-to-r from-fuchsia-500 to-violet-500 px-5 py-3 font-semibold text-white transition hover:scale-[1.02] hover:from-fuchsia-400 hover:to-violet-400;
+}
+
+.button-secondary {
+  @apply inline-flex items-center justify-center rounded-2xl border border-white/10 bg-white/5 px-5 py-3 font-semibold text-white transition hover:bg-white/10;
+}
+
+.input-chip {
+  @apply rounded-2xl border border-white/10 bg-white/5 px-4 py-2 text-sm text-white outline-none transition focus:border-fuchsia-400;
+}
